@@ -1,0 +1,51 @@
+<!-- KhangNPCE181578 - ASS2 -->
+
+<%- include('../partials/header') %>
+<div class="container mt-4">
+  <div class="d-flex justify-content-between mb-3">
+    <h2>Reports</h2>
+    <a href="/reports/create" class="btn btn-primary">Create Report</a>
+  </div>
+  <form class="d-flex gap-2 mb-3" method="GET" action="/reports">
+    <input type="text" name="project" class="form-control" placeholder="Project" value="<%= query.project || '' %>">
+    <select name="status" class="form-select">
+      <option value="">All status</option>
+      <option value="open" <%= query.status==='open'?'selected':'' %>>open</option>
+      <option value="in-progress" <%= query.status==='in-progress'?'selected':'' %>>in-progress</option>
+      <option value="resolved" <%= query.status==='resolved'?'selected':'' %>>resolved</option>
+      <option value="closed" <%= query.status==='closed'?'selected':'' %>>closed</option>
+    </select>
+    <select name="severity" class="form-select">
+      <option value="">All severity</option>
+      <option value="low" <%= query.severity==='low'?'selected':'' %>>low</option>
+      <option value="medium" <%= query.severity==='medium'?'selected':'' %>>medium</option>
+      <option value="high" <%= query.severity==='high'?'selected':'' %>>high</option>
+    </select>
+    <button class="btn btn-success">Filter</button>
+  </form>
+  <table class="table">
+    <thead><tr>
+      <th>Title</th><th>Project</th><th>Severity</th><th>Status</th>
+      <th>Assigned To</th><th>Created At</th><th>Actions</th>
+    </tr></thead>
+    <tbody>
+      <% reports.forEach(r => { %>
+      <tr>
+        <td><%= r.title %></td>
+        <td><%= r.project %></td>
+        <td><%= r.severity %></td>
+        <td><%= r.status %></td>
+        <td><%= r.assignedTo ? r.assignedTo.name : 'Unassigned' %></td>
+        <td><%= r.createdAt ? r.createdAt.toLocaleString() : '' %></td>
+        <td>
+          <a href="/reports/edit/<%= r._id %>" class="btn btn-sm btn-warning">Edit</a>
+          <form action="/reports/delete/<%= r._id %>" method="POST" style="display:inline">
+            <button class="btn btn-sm btn-danger">Delete</button>
+          </form>
+        </td>
+      </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>
+<%- include('../partials/footer') %>

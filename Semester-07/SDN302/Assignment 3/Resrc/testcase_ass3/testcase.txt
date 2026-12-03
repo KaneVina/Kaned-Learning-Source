@@ -1,0 +1,156 @@
+# QUICK TEST GUIDE - Assignment 3 Bug Report Authentication
+
+## Project Setup Information
+
+**Project folder:** assignment3_<memberCode>
+**Database name:** BugReport
+**Collections:** roles, users, reports
+**Server Port:** 8002
+
+---
+
+## ✅ Task 1: Database Setup & Import Data
+
+Import:
+- roles.json
+- users.json
+- reports.json
+
+into database: BugReport
+
+---
+
+## ✅ Task 2: API – POST /users/signup
+
+Endpoint:
+POST http://localhost:8002/users/signup
+
+Request Body:
+
+{
+  "username": "student1",
+  "email": "student1@gmail.com",
+  "password": "123456",
+  "role": "user"
+}
+
+Check:
+- User created successfully
+- Password stored as bcrypt hash
+- Return JSON response
+
+Duplicate Email Test:
+Send the same request again.
+
+Expected:
+- 400 Bad Request
+- Appropriate error message
+
+---
+
+## ✅ Task 3: API – POST /users/signin
+
+Endpoint:
+POST http://localhost:8002/users/signin
+
+Request Body:
+
+{
+  "email": "student1@gmail.com",
+  "password": "123456"
+}
+
+Check:
+- Login successful
+- JWT token returned
+
+Invalid Password Test:
+
+{
+  "email": "student1@gmail.com",
+  "password": "999999"
+}
+
+Expected:
+- 401 Unauthorized
+
+Invalid Email Test:
+
+{
+  "email": "notfound@gmail.com",
+  "password": "123456"
+}
+
+Expected:
+- 401 Unauthorized
+
+Save the JWT token for Task 4 and Task 5.
+
+---
+
+## ✅ Task 4: API – GET /reports
+
+Endpoint:
+GET http://localhost:8002/reports
+
+Authorization:
+Bearer Token <jwt_token>
+
+Check:
+- JWT authentication works
+- Only reports assigned to logged-in user are returned
+- assignedTo is populated with:
+  _id
+  username
+  email
+
+Missing Token Test:
+Expected 401 Unauthorized
+
+Invalid Token Test:
+Authorization: Bearer abcxyz
+
+Expected 401 Unauthorized
+
+---
+
+## ✅ Task 5: API – GET /users
+
+Endpoint:
+GET http://localhost:8002/users
+
+Authorization:
+Bearer Token <admin_token>
+
+Check:
+- JWT authentication works
+- Role validation works
+- Return all users
+- Role information is populated
+
+Non-Admin Test:
+
+{
+  "email": "user.he180001@gmail.com",
+  "password": "123456"
+}
+
+Expected:
+- 403 Forbidden
+- Admin access only
+
+---
+
+## Sample Accounts
+
+Admin:
+admin.he180001@gmail.com
+123456
+
+Moderator:
+moderator.he180001@gmail.com
+123456
+
+User:
+user.he180001@gmail.com
+123456

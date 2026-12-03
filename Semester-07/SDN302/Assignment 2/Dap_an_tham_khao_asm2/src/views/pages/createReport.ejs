@@ -1,0 +1,28 @@
+<!-- KhangNPCE181578 - ASS2 -->
+<%- include('../partials/header') %>
+<div class="container mt-4">
+  <h2>Create Report</h2>
+  <form action="/reports/create" method="POST">
+    <input type="text" name="title" class="form-control mb-2" placeholder="Title" required>
+    <textarea name="description" class="form-control mb-2" placeholder="Description" required></textarea>
+    <input type="text" name="project" class="form-control mb-2" placeholder="Project">
+    <select name="severity" class="form-select mb-2">
+      <option value="low">low</option>
+      <option value="medium">medium</option>
+      <option value="high">high</option>
+    </select>
+    <select name="status" class="form-select mb-2">
+      <option value="open">open</option>
+      <option value="in-progress">in-progress</option>
+      <option value="resolved">resolved</option>
+      <option value="closed">closed</option>
+    </select>
+    <select name="assignedTo" class="form-select mb-2">
+      <% users.forEach(u => { %>
+      <option value="<%= u._id %>"><%= u.name %> - <%= u.email %></option>
+      <% }) %>
+    </select>
+    <button class="btn btn-primary">Create</button>
+  </form>
+</div>
+<%- include('../partials/footer') %>

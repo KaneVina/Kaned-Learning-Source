@@ -1,0 +1,72 @@
+[
+  {
+    "_id": { "$oid": "674b1001a1f9a1c001000000" },
+    "username": "anna_fashion",
+    "password": "$2b$10$hashedpassword1",
+    "role": "user",
+    "createdAt": "2025-10-29T08:00:00Z"
+  },
+  {
+    "_id": { "$oid": "674b1001a1f9a1c002000000" },
+    "username": "john_style",
+    "password": "$2b$10$hashedpassword2",
+    "role": "user",
+    "createdAt": "2025-10-29T08:10:00Z"
+  },
+  {
+    "_id": { "$oid": "674b1001a1f9a1c003000000" },
+    "username": "maria_look",
+    "password": "$2b$10$hashedpassword3",
+    "role": "user",
+    "createdAt": "2025-10-29T08:20:00Z"
+  },
+  {
+    "_id": { "$oid": "674b1001a1f9a1c004000000" },
+    "username": "david_trend",
+    "password": "$2b$10$hashedpassword4",
+    "role": "user",
+    "createdAt": "2025-10-29T08:30:00Z"
+  },
+  {
+    "_id": { "$oid": "674b1001a1f9a1c005000000" },
+    "username": "lucas_modern",
+    "password": "$2b$10$hashedpassword5",
+    "role": "user",
+    "createdAt": "2025-10-29T08:40:00Z"
+  },
+  {
+    "_id": { "$oid": "674b1001a1f9a1c006000000" },
+    "username": "jane_vogue",
+    "password": "$2b$10$hashedpassword6",
+    "role": "user",
+    "createdAt": "2025-10-29T08:50:00Z"
+  },
+  {
+    "_id": { "$oid": "674b1001a1f9a1c007000000" },
+    "username": "chris_lux",
+    "password": "$2b$10$hashedpassword7",
+    "role": "user",
+    "createdAt": "2025-10-29T09:00:00Z"
+  },
+  {
+    "_id": { "$oid": "674b1001a1f9a1c008000000" },
+    "username": "emily_glam",
+    "password": "$2b$10$hashedpassword8",
+    "role": "user",
+    "createdAt": "2025-10-29T09:10:00Z"
+  },
+  {
+    "_id": { "$oid": "674b1001a1f9a1c009000000" },
+    "username": "admin_fashion",
+    "password": "$2b$10$hashedpassword9",
+    "role": "admin",
+    "createdAt": "2025-10-29T09:20:00Z"
+  },
+  {
+    "_id": { "$oid": "674b1001a1f9a1c010000000" },
+    "username": "sophia_style",
+    "password": "$2b$10$hashedpassword10",
+    "role": "user",
+    "createdAt": "2025-10-29T09:30:00Z"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "_id": { "$oid": "674b2001b2f9a2c001000000" },
+    "name": "Denim Jacket",
+    "category": "Jacket",
+    "brand": "Levi’s",
+    "price": 120,
+    "description": "Classic blue denim jacket for all seasons.",
+    "imageUrl": "/images/jacket01.jpg",
+    "averageRating": 4.3
+  },
+  {
+    "_id": { "$oid": "674b2001b2f9a2c002000000" },
+    "name": "Summer Linen Dress",
+    "category": "Dress",
+    "brand": "Zara",
+    "price": 79.99,
+    "description": "Lightweight linen dress with modern cut.",
+    "imageUrl": "/images/dress01.jpg",
+    "averageRating": 4.6
+  },
+  {
+    "_id": { "$oid": "674b2001b2f9a2c003000000" },
+    "name": "Cotton T-shirt",
+    "category": "T-shirt",
+    "brand": "Uniqlo",
+    "price": 19.99,
+    "description": "Soft cotton T-shirt with relaxed fit.",
+    "imageUrl": "/images/tshirt01.jpg",
+    "averageRating": 4.4
+  },
+  {
+    "_id": { "$oid": "674b2001b2f9a2c004000000" },
+    "name": "Leather Boots",
+    "category": "Shoes",
+    "brand": "H&M",
+    "price": 89.99,
+    "description": "Durable leather boots for urban fashion.",
+    "imageUrl": "/images/boots01.jpg",
+    "averageRating": 4.2
+  },
+  {
+    "_id": { "$oid": "674b2001b2f9a2c005000000" },
+    "name": "Slim Fit Jeans",
+    "category": "Pants",
+    "brand": "Levi’s",
+    "price": 69.99,
+    "description": "Stylish slim-fit jeans with stretch comfort.",
+    "imageUrl": "/images/jeans01.jpg",
+    "averageRating": 4.5
+  },
+  {
+    "_id": { "$oid": "674b2001b2f9a2c006000000" },
+    "name": "Wool Sweater",
+    "category": "Sweater",
+    "brand": "Mango",
+    "price": 59.99,
+    "description": "Warm wool sweater for cool weather.",
+    "imageUrl": "/images/sweater01.jpg",
+    "averageRating": 4.7
+  },
+  {
+    "_id": { "$oid": "674b2001b2f9a2c007000000" },
+    "name": "Sports Hoodie",
+    "category": "Hoodie",
+    "brand": "Nike",
+    "price": 65,
+    "description": "Comfortable hoodie suitable for workouts.",
+    "imageUrl": "/images/hoodie01.jpg",
+    "averageRating": 4.8
+  },
+  {
+    "_id": { "$oid": "674b2001b2f9a2c008000000" },
+    "name": "Silk Scarf",
+    "category": "Accessory",
+    "brand": "Gucci",
+    "price": 150,
+    "description": "Elegant silk scarf for special occasions.",
+    "imageUrl": "/images/scarf01.jpg",
+    "averageRating": 4.9
+  },
+  {
+    "_id": { "$oid": "674b2001b2f9a2c009000000" },
+    "name": "Classic Blazer",
+    "category": "Blazer",
+    "brand": "Hugo Boss",
+    "price": 210,
+    "description": "Tailored blazer suitable for formal wear.",
+    "imageUrl": "/images/blazer01.jpg",
+    "averageRating": 4.5
+  },
+  {
+    "_id": { "$oid": "674b2001b2f9a2c010000000" },
+    "name": "Running Shorts",
+    "category": "Sportswear",
+    "brand": "Adidas",
+    "price": 35,
+    "description": "Lightweight and breathable running shorts.",
+    "imageUrl": "/images/shorts01.jpg",
+    "averageRating": 4.1
+  }
+]

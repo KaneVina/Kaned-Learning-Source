@@ -1,0 +1,27 @@
+<!-- KhangNPCE181578 - ASS2 -->
+<%- include('../partials/header') %>
+<div class="container mt-4">
+  <h2>Edit Report</h2>
+  <form action="/reports/edit/<%= report._id %>" method="POST">
+    <input type="text" name="title" class="form-control mb-2" value="<%= report.title %>" required>
+    <textarea name="description" class="form-control mb-2" required><%= report.description %></textarea>
+    <input type="text" name="project" class="form-control mb-2" value="<%= report.project %>">
+    <select name="severity" class="form-select mb-2">
+      <% ['low','medium','high'].forEach(s => { %>
+      <option value="<%= s %>" <%= report.severity===s?'selected':'' %>><%= s %></option>
+      <% }) %>
+    </select>
+    <select name="status" class="form-select mb-2">
+      <% ['open','in-progress','resolved','closed'].forEach(s => { %>
+      <option value="<%= s %>" <%= report.status===s?'selected':'' %>><%= s %></option>
+      <% }) %>
+    </select>
+    <select name="assignedTo" class="form-select mb-2">
+      <% users.forEach(u => { %>
+      <option value="<%= u._id %>" <%= report.assignedTo && report.assignedTo.toString()===u._id.toString()?'selected':'' %>><%= u.name %></option>
+      <% }) %>
+    </select>
+    <button class="btn btn-warning">Update</button>
+  </form>
+</div>
+<%- include('../partials/footer') %>

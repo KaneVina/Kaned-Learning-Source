@@ -1,0 +1,16 @@
+Task 1:
+   project folder: FashionSys
+   database named: FashionDB_2025
+   collections: Users, Clothes, and Reviews
+
+Task 2: 
+
+Task 3: 
+
+Task 4: 
+	
+
+Task 5: 
+
+
+Task 6: 

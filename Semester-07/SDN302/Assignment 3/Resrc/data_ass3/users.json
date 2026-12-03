@@ -1,0 +1,44 @@
+[
+  {
+    "_id": {
+      "$oid": "685100000000000000000001"
+    },
+    "username": "admin_HE180001",
+    "email": "admin.he180001@gmail.com",
+    "password": "$2b$10$0A9M4s0LGfYk8Z6h3xLQ3.rDdbChtD7agEXkNKO.TPQ0PqSxkbZrS",
+    "role": {
+      "$oid": "685000000000000000000001"
+    },
+    "createdAt": {
+      "$date": "2026-07-01T08:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "685100000000000000000002"
+    },
+    "username": "moderator_HE180001",
+    "email": "moderator.he180001@gmail.com",
+    "password": "$2b$10$0A9M4s0LGfYk8Z6h3xLQ3.rDdbChtD7agEXkNKO.TPQ0PqSxkbZrS",
+    "role": {
+      "$oid": "685000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-07-01T08:05:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "685100000000000000000003"
+    },
+    "username": "user_HE180001",
+    "email": "user.he180001@gmail.com",
+    "password": "$2b$10$0A9M4s0LGfYk8Z6h3xLQ3.rDdbChtD7agEXkNKO.TPQ0PqSxkbZrS",
+    "role": {
+      "$oid": "685000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-07-01T08:10:00.000Z"
+    }
+  }
+]

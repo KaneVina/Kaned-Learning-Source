@@ -1,0 +1,82 @@
+[
+  {
+    "_id": { "$oid": "674b3001c3f9a3c001000000" },
+    "userId": { "$oid": "674b1001a1f9a1c001000000" },
+    "clothId": { "$oid": "674b2001b2f9a2c001000000" },
+    "rating": 5,
+    "comment": "Perfect denim jacket – fits great!",
+    "createdAt": "2025-10-29T10:00:00Z"
+  },
+  {
+    "_id": { "$oid": "674b3001c3f9a3c002000000" },
+    "userId": { "$oid": "674b1001a1f9a1c002000000" },
+    "clothId": { "$oid": "674b2001b2f9a2c002000000" },
+    "rating": 4,
+    "comment": "Nice material, a bit long though.",
+    "createdAt": "2025-10-29T10:05:00Z"
+  },
+  {
+    "_id": { "$oid": "674b3001c3f9a3c003000000" },
+    "userId": { "$oid": "674b1001a1f9a1c003000000" },
+    "clothId": { "$oid": "674b2001b2f9a2c003000000" },
+    "rating": 5,
+    "comment": "The T-shirt is very soft and comfortable.",
+    "createdAt": "2025-10-29T10:10:00Z"
+  },
+  {
+    "_id": { "$oid": "674b3001c3f9a3c004000000" },
+    "userId": { "$oid": "674b1001a1f9a1c004000000" },
+    "clothId": { "$oid": "674b2001b2f9a2c004000000" },
+    "rating": 4,
+    "comment": "Good quality leather boots!",
+    "createdAt": "2025-10-29T10:15:00Z"
+  },
+  {
+    "_id": { "$oid": "674b3001c3f9a3c005000000" },
+    "userId": { "$oid": "674b1001a1f9a1c005000000" },
+    "clothId": { "$oid": "674b2001b2f9a2c005000000" },
+    "rating": 5,
+    "comment": "Great jeans with perfect fit!",
+    "createdAt": "2025-10-29T10:20:00Z"
+  },
+  {
+    "_id": { "$oid": "674b3001c3f9a3c006000000" },
+    "userId": { "$oid": "674b1001a1f9a1c006000000" },
+    "clothId": { "$oid": "674b2001b2f9a2c006000000" },
+    "rating": 5,
+    "comment": "So warm and cozy sweater.",
+    "createdAt": "2025-10-29T10:25:00Z"
+  },
+  {
+    "_id": { "$oid": "674b3001c3f9a3c007000000" },
+    "userId": { "$oid": "674b1001a1f9a1c007000000" },
+    "clothId": { "$oid": "674b2001b2f9a2c007000000" },
+    "rating": 4,
+    "comment": "Nice hoodie but color fades slightly.",
+    "createdAt": "2025-10-29T10:30:00Z"
+  },
+  {
+    "_id": { "$oid": "674b3001c3f9a3c008000000" },
+    "userId": { "$oid": "674b1001a1f9a1c008000000" },
+    "clothId": { "$oid": "674b2001b2f9a2c008000000" },
+    "rating": 5,
+    "comment": "Absolutely luxurious scarf!",
+    "createdAt": "2025-10-29T10:35:00Z"
+  },
+  {
+    "_id": { "$oid": "674b3001c3f9a3c009000000" },
+    "userId": { "$oid": "674b1001a1f9a1c009000000" },
+    "clothId": { "$oid": "674b2001b2f9a2c009000000" },
+    "rating": 5,
+    "comment": "Perfect blazer for business meetings.",
+    "createdAt": "2025-10-29T10:40:00Z"
+  },
+  {
+    "_id": { "$oid": "674b3001c3f9a3c010000000" },
+    "userId": { "$oid": "674b1001a1f9a1c010000000" },
+    "clothId": { "$oid": "674b2001b2f9a2c010000000" },
+    "rating": 4,
+    "comment": "Light and comfortable shorts for daily jogging.",
+    "createdAt": "2025-10-29T10:45:00Z"
+  }
+]
