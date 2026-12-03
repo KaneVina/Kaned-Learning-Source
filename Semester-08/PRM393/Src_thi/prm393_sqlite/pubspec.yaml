@@ -1,0 +1,35 @@
+name: prm393_sqlite
+description: "PRM393 template: CRUD tự sinh từ khai báo field (config.dart). Flutter + Riverpod + SQLite (sqflite)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.2.0
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  # Cần cho chạy trên trình duyệt web (xem README: dart run sqflite_common_ffi_web:setup)
+  sqflite_common_ffi_web:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ====== ẢNH / FILE TÀI NGUYÊN (assets) ======
+  # Mọi file nằm trong thư mục assets/images/ đều dùng được trong app
+  # (ví dụ ảnh banner: xem kBannerAsset trong lib/config.dart).
+  # - Dòng dưới phải có dấu "/" ở cuối và thụt lề đúng 4 khoảng trắng.
+  # - Ảnh để ở thư mục khác (vd assets/resources/)? Thêm 1 dòng tương tự:
+  #       - assets/resources/
+  # - Sau khi sửa pubspec.yaml: chạy `flutter pub get` rồi DỪNG app và Run lại.
+  assets:
+    - assets/images/
