@@ -1,0 +1,100 @@
+# QUICK TEST GUIDE - SalonApp PE Exam
+
+## Project Setup Information
+
+**Project folder:** `SalonApp_StudentCode`  
+**Database name:** `SalonDB_2026`  
+**Collections:** `users`, `services`, `appointments`  
+**Server Port:** `8386`
+
+---
+
+## ✅ Task 1: Database Setup & import Data
+**Objective:** Initialize MongoDB database and import data
+
+Import: users.json, services.json, and appointments.json into SalonDB_2026
+
+
+## ✅ Task 2: API – GET /services
+
+Endpoint: http://localhost:8386/services
+
+## Check:
+# Data available
+# Return JSON
+# Sort in ascending order by price
+
+
+## ✅ Task 3: API – POST /users/register
+
+Endpoint: POST "http://localhost:8386/users/register"
+
+# Postman Setup:
+- **Method:** POST
+- **Tab:** Body → raw → JSON
+- **Headers:** Content-Type: application/json (auto-set)
+
+# Request Body:
+json:
+{
+    "name": "Test student",
+    "email": "teststudent@salon.com",
+    "password": "123456"
+}
+
+# Try registering the same email again: http://localhost:8386/users/register
+json:
+{
+    "name": "Test student",
+    "email": "teststudent@salon.com",
+    "password": "123456"
+}
+
+## ✅ Task 4: API – POST /users/login
+
+**Objective:** Authenticate user and receive JWT token
+
+Endpoint: POST http://localhost:8386/users/login
+
+json:
+{
+    "email": "teststudent@salon.com",
+    "password": "123456"
+}
+
+# ⚠️ IMPORTANT:
+**Save the token value from the response!** You will need it for Task 5.
+
+
+## ✅ Task 5: API – POST /appointments
+
+**Objective:** allows an authenticated customer to book a salon appointment.
+
+Endpoint: POST http://localhost:8386/appointments
+
+# Postman Setup - Method 2 (Authorization Tab):
+- **Method:** POST
+- **Tab:** Body → raw → JSON
+- **Tab:** Authorization
+  - Type: `Bearer Token`
+  - Token: `<paste_token_from_task_4>` (without "Bearer" prefix)
+
+# Request Body (Copy-Paste):
+json:
+{
+  "serviceId": "65f100000000000000000003",
+  "appointmentDate": "2026-07-25",
+  "appointmentTime": "09:00"
+}
+
+
+## ✅ Task 6: API – GET /users/:userId/appointments/view (EJS)
+
+**Objective:** Retrieve all appointments belonging to the specified customer and populate service information from the Services collection using EJS template (No authentication required)
+
+# Endpoint: http://localhost:8386/users/65f000000000000000000001/appointments/view
+
+** OR using newly registered user ID (from Task 3):**
+
+
+**Good luck with your exam!**

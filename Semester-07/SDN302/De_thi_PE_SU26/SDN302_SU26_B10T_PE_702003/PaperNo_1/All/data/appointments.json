@@ -1,0 +1,162 @@
+[
+  {
+    "_id": {
+      "$oid": "65f200000000000000000001"
+    },
+    "customer": {
+      "$oid": "65f000000000000000000001"
+    },
+    "service": {
+      "$oid": "65f100000000000000000002"
+    },
+    "appointmentDate": {
+      "$date": "2026-03-15T00:00:00.000Z"
+    },
+    "appointmentTime": "09:00",
+    "status": "scheduled"
+  },
+  {
+    "_id": {
+      "$oid": "65f200000000000000000002"
+    },
+    "customer": {
+      "$oid": "65f000000000000000000001"
+    },
+    "service": {
+      "$oid": "65f100000000000000000004"
+    },
+    "appointmentDate": {
+      "$date": "2026-03-18T00:00:00.000Z"
+    },
+    "appointmentTime": "14:30",
+    "status": "completed"
+  },
+  {
+    "_id": {
+      "$oid": "65f200000000000000000003"
+    },
+    "customer": {
+      "$oid": "65f000000000000000000001"
+    },
+    "service": {
+      "$oid": "65f100000000000000000001"
+    },
+    "appointmentDate": {
+      "$date": "2026-03-21T00:00:00.000Z"
+    },
+    "appointmentTime": "08:30",
+    "status": "scheduled"
+  },
+  {
+    "_id": {
+      "$oid": "65f200000000000000000004"
+    },
+    "customer": {
+      "$oid": "65f000000000000000000001"
+    },
+    "service": {
+      "$oid": "65f100000000000000000005"
+    },
+    "appointmentDate": {
+      "$date": "2026-03-25T00:00:00.000Z"
+    },
+    "appointmentTime": "16:00",
+    "status": "cancelled"
+  },
+  {
+    "_id": {
+      "$oid": "65f200000000000000000005"
+    },
+    "customer": {
+      "$oid": "65f000000000000000000002"
+    },
+    "service": {
+      "$oid": "65f100000000000000000003"
+    },
+    "appointmentDate": {
+      "$date": "2026-03-16T00:00:00.000Z"
+    },
+    "appointmentTime": "10:00",
+    "status": "scheduled"
+  },
+  {
+    "_id": {
+      "$oid": "65f200000000000000000006"
+    },
+    "customer": {
+      "$oid": "65f000000000000000000002"
+    },
+    "service": {
+      "$oid": "65f100000000000000000002"
+    },
+    "appointmentDate": {
+      "$date": "2026-03-19T00:00:00.000Z"
+    },
+    "appointmentTime": "13:00",
+    "status": "completed"
+  },
+  {
+    "_id": {
+      "$oid": "65f200000000000000000007"
+    },
+    "customer": {
+      "$oid": "65f000000000000000000002"
+    },
+    "service": {
+      "$oid": "65f100000000000000000004"
+    },
+    "appointmentDate": {
+      "$date": "2026-03-22T00:00:00.000Z"
+    },
+    "appointmentTime": "15:30",
+    "status": "scheduled"
+  },
+  {
+    "_id": {
+      "$oid": "65f200000000000000000008"
+    },
+    "customer": {
+      "$oid": "65f000000000000000000003"
+    },
+    "service": {
+      "$oid": "65f100000000000000000005"
+    },
+    "appointmentDate": {
+      "$date": "2026-03-17T00:00:00.000Z"
+    },
+    "appointmentTime": "11:00",
+    "status": "completed"
+  },
+  {
+    "_id": {
+      "$oid": "65f200000000000000000009"
+    },
+    "customer": {
+      "$oid": "65f000000000000000000003"
+    },
+    "service": {
+      "$oid": "65f100000000000000000001"
+    },
+    "appointmentDate": {
+      "$date": "2026-03-24T00:00:00.000Z"
+    },
+    "appointmentTime": "09:30",
+    "status": "scheduled"
+  },
+  {
+    "_id": {
+      "$oid": "65f200000000000000000010"
+    },
+    "customer": {
+      "$oid": "65f000000000000000000003"
+    },
+    "service": {
+      "$oid": "65f100000000000000000003"
+    },
+    "appointmentDate": {
+      "$date": "2026-03-28T00:00:00.000Z"
+    },
+    "appointmentTime": "14:00",
+    "status": "cancelled"
+  }
+]

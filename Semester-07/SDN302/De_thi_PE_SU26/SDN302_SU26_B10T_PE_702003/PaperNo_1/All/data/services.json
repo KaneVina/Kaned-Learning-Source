@@ -1,0 +1,42 @@
+[
+  {
+    "_id": {
+      "$oid": "65f100000000000000000001"
+    },
+    "serviceName": "Hair Wash",
+    "price": 5,
+    "duration": 15
+  },
+  {
+    "_id": {
+      "$oid": "65f100000000000000000002"
+    },
+    "serviceName": "Haircut",
+    "price": 10,
+    "duration": 30
+  },
+  {
+    "_id": {
+      "$oid": "65f100000000000000000003"
+    },
+    "serviceName": "Hair Styling",
+    "price": 15,
+    "duration": 45
+  },
+  {
+    "_id": {
+      "$oid": "65f100000000000000000004"
+    },
+    "serviceName": "Hair Coloring",
+    "price": 25,
+    "duration": 90
+  },
+  {
+    "_id": {
+      "$oid": "65f100000000000000000005"
+    },
+    "serviceName": "Hair Treatment",
+    "price": 30,
+    "duration": 60
+  }
+]

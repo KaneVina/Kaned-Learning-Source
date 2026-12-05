@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Hair Salon Appointment Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .customer-info {
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Hair Salon Appointment Report</h2>
+
+    <!--
+    =====================================================
+    STUDENT TASKS
+
+    Complete ALL 4 EJS regions below:
+
+    REGION 1 : Display Customer Name
+    REGION 2 : Display Customer ID
+    REGION 3 : Display Total Appointments
+    REGION 4 : Render Appointment Table Rows
+
+    Available variables:
+
+    - customer
+    - appointments
+
+    =====================================================
+    -->
+
+    <div class="customer-info">
+
+        <p>
+            <strong>Customer Name:</strong>
+
+            <!-- ========================= -->
+            <!-- REGION 1 - CUSTOMER NAME -->
+            <!-- Display customer name    -->
+            <!-- ========================= -->
+
+        </p>
+
+        <p>
+            <strong>Customer ID:</strong>
+
+            <!-- ======================= -->
+            <!-- REGION 2 - CUSTOMER ID -->
+            <!-- Display customer ID    -->
+            <!-- ======================= -->
+
+        </p>
+
+        <p>
+            <strong>Total Appointments:</strong>
+
+            <!-- ================================= -->
+            <!-- REGION 3 - TOTAL APPOINTMENTS     -->
+            <!-- Display appointments.length       -->
+            <!-- ================================= -->
+
+        </p>
+
+    </div>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>No.</th>
+                <th>Service Name</th>
+                <th>Price ($)</th>
+                <th>Duration (mins)</th>
+                <th>Appointment Date</th>
+                <th>Appointment Time</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <!-- ====================================================== -->
+            <!-- REGION 4 - APPOINTMENT TABLE                           -->
+            <!--                                                        -->
+            <!-- Use EJS loop to render all appointments.               -->
+            <!--                                                        -->
+            <!-- Required columns:                                      -->
+            <!-- 1. Row Number                                          -->
+            <!-- 2. Service Name                                        -->
+            <!-- 3. Price                                               -->
+            <!-- 4. Duration                                            -->
+            <!-- 5. Appointment Date                                    -->
+            <!-- 6. Appointment Time                                    -->
+            <!-- 7. Status                                              -->
+            <!--                                                        -->
+            <!-- Note: service information is available via             -->
+            <!-- appointment.service after populate()                   -->
+            <!-- ====================================================== -->
+
+        </tbody>
+
+    </table>
+
+</body>
+</html>
+
+<!--
+========================================
+STUDENT NOTES
+========================================
+
+1. Save this file as:
+
+   views/appointments.ejs
+
+2. Complete ALL 4 required regions.
+
+3. The controller should pass:
+
+   - customer
+   - appointments
+
+4. Testing URL:
+
+   - Visit: http://localhost:8386/users/65f000000000000000000001/appointments/view
+
+   Good luck with your exam!  
+-->

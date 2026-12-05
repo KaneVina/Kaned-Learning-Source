@@ -1,0 +1,26 @@
+[
+  {
+    "_id": {
+      "$oid": "65f000000000000000000001"
+    },
+    "name": "Nguyen Van A",
+    "email": "a@gmail.com",
+    "password": "$2b$10$0A9M4s0LGfYk8Z6h3xLQ3.rDdbChtD7agEXkNKO.TPQ0PqSxkbZrS"
+  },
+  {
+    "_id": {
+      "$oid": "65f000000000000000000002"
+    },
+    "name": "Tran Thi B",
+    "email": "b@gmail.com",
+    "password": "$2b$10$0A9M4s0LGfYk8Z6h3xLQ3.rDdbChtD7agEXkNKO.TPQ0PqSxkbZrS"
+  },
+  {
+    "_id": {
+      "$oid": "65f000000000000000000003"
+    },
+    "name": "Le Van C",
+    "email": "c@gmail.com",
+    "password": "$2b$10$0A9M4s0LGfYk8Z6h3xLQ3.rDdbChtD7agEXkNKO.TPQ0PqSxkbZrS"
+  }
+]

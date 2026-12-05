@@ -1,0 +1,2 @@
+npm install express ejs mongoose jsonwebtoken bcrypt dotenv cors ; npm install -D nodemon
+
